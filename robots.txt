@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /panel.php
+Disallow: /carga.php
+Disallow: /datos.php
+Disallow: /ajustes.php
+Disallow: /lib.php
+Sitemap: https://tudominio.com/sitemap.xml
